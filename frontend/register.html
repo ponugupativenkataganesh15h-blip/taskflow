@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register - TaskFlow</title>
+
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+    <div class="auth-container">
+
+        <div class="auth-box">
+
+            <h1>TaskFlow</h1>
+            <h2>Create Account</h2>
+
+            <p>Join TaskFlow and manage your projects.</p>
+
+            <form id="registerForm">
+
+                <label>Username</label>
+                <input type="text" id="username"
+                       placeholder="Enter username" required>
+
+                <label>Email</label>
+                <input type="email" id="email"
+                       placeholder="Enter email" required>
+
+                <label>Password</label>
+                <input type="password" id="password"
+                       placeholder="Create password" required>
+
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword"
+                       placeholder="Confirm password" required>
+
+                <button type="submit">Create Account</button>
+
+                <p id="message"></p>
+
+            </form>
+
+            <p class="switch">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+</html>
