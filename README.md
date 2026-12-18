@@ -47,3 +47,40 @@ TaskFlow/
     ├── .env.example    # Environment variable template
     └── middleware/
         └── auth.js     # JWT verification middleware
+Local Setup & Execution
+Prerequisites
+Node.js (v18+ recommended)
+
+MySQL Server
+
+1. Database Setup
+Start your local MySQL server.
+
+Import backend/database.sql into MySQL to create taskflow_db and its 6 tables.
+
+2. Backend Setup
+Bash
+cd backend
+npm install
+Create a .env file inside backend/ based on .env.example:
+
+Code snippet
+PORT=8000
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_mysql_password
+DB_NAME=taskflow_db
+JWT_SECRET=your_jwt_secret_key
+Start the backend server:
+
+Bash
+npm run dev
+The API will run at http://127.0.0.1:8000.
+
+3. Frontend Setup
+Open the root TaskFlow folder in VS Code, right-click index.html, and choose Open with Live Server (runs at http://127.0.0.1:5500).
+
+Author
+Ponugupati Venkata Ganesh
+
+GitHub: ponugupativenkataganesh15h-blip
